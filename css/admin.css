@@ -1,0 +1,167 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+.adminLoginBox{
+  width: 30%;
+  border: 1px solid #ccc;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  padding: 20px;
+  
+}
+#admintost i:hover,#editIcon:hover{cursor: pointer;color: red;}
+#leftMenu{
+  width: 20%;
+  height: 100vh;
+  background: gray;
+
+}
+#rightMenu{
+  width: 80%;
+  min-height: 100vh;
+  border: white 1px solid;
+
+}
+#userIcon{
+  font-size: 22px;
+}
+#hiiadminBox{
+  height: 120px;
+}
+#headerBox{
+  width: 100%;
+  height: 60px;
+  background-color: gray;
+}
+#barIcon{
+  font-size: 22px;
+  margin-top: 20px;
+  margin-left: 20px;
+  color: white;
+}
+#page{
+  width: 100%;
+
+  background: gray;
+}
+#category_menu .collapse_item:hover .active{
+  border: 1px solid #ccc !important;
+  border-radius: 5px;
+}
+.formating{
+  bottom: 0px;
+  width: 100% !important;
+  height: 60px !important;
+  background: black;
+}
+#showcase_img_preview{
+  width:100%;
+  height:370px;
+   background:red;
+   position: relative;
+   display: flex;
+}
+
+.shocase_txt{
+  position: absolute;
+
+}
+.shocase_subtitle{
+  margin-top: 50px;
+}
+.showcase_btnPreview_area{
+  position: absolute;
+  top: 130px;
+}
+
+
+
+@media (max-width:768px) {
+  .adminLoginBox{
+    width: 80% !important;
+
+  }
+}
+
+
+
+/* HTML: <div class="loader"></div> */
+.loader {
+  width: 50px;
+  aspect-ratio: 1;
+  display: grid;
+}
+.loader::before,
+.loader::after {
+  content:"";
+  grid-area: 1/1;
+  --c:no-repeat radial-gradient(farthest-side,#25b09b 92%,#0000);
+  background:
+    var(--c) 50%  0,
+    var(--c) 50%  100%,
+    var(--c) 100% 50%,
+    var(--c) 0    50%;
+  background-size: 12px 12px;
+  animation: l12 1s infinite;
+}
+.loader::before {
+  margin: 4px;
+  filter: hue-rotate(45deg);
+  background-size: 8px 8px;
+  animation-timing-function: linear
+}
+
+@keyframes l12 {
+  100%{transform: rotate(.5turn)}
+}
+
+#next,#prev,#brandprev,#brandnext{
+  width: 20%;
+  height: 40px;
+  border: 1px solid #ccc;
+  background: white;
+  box-shadow: 1px 2px 0px 0.2px #ccc;
+  opacity: 0;
+  z-index: -1;
+  border-radius: 5px;
+}
+#next:hover,#prev:hover,#brandprev:hover,#brandnext:hover{
+  background: black;
+  color: white;
+}
+#brand_table tr{
+  border: 1px solid black;
+}
+#brand_table td,#brand_table th{
+  border: 1px solid gray;
+}
+#brand_table td{
+  text-transform: capitalize;
+}
+
+#product_pic_box{
+  width: 80%;
+  height: 70px;
+  background: white;
+  margin: auto;
+  box-shadow: 0px 4px 4px gray;
+  position: relative;
+}
+#productpicInput{
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  position: absolute;
+cursor: pointer;
+}
+#product_pic_icon{
+  font-size: 55px;
+  position: absolute;
+  top: 10px;
+  left: 30px;
+
+}
